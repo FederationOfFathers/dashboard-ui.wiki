@@ -1,6 +1,7 @@
 # Beta Release v.1
+Some general details regarding what we want for beta 1.
 
-### Tasklist
+### Beta 1 Tasklist
 
 Needed features to accomplish a Beta Launch:  
 
